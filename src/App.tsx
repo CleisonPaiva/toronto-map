@@ -1,12 +1,13 @@
 import { Menubar } from 'primereact/menubar';
 import "primereact/resources/themes/lara-light-cyan/theme.css";
 import 'primeicons/primeicons.css';
-import { Routes, Route, useNavigate } from 'react-router-dom';
+import { Routes, Route, useNavigate, useLocation } from 'react-router-dom';
 import { MapLeaflet } from './components/MapLeaflet';
 import { MapOpenlayer } from './components/MapOpenlayer';
 
 export default function App() {
     const navigate = useNavigate();
+    const location = useLocation();
 
     const items = [
         {
